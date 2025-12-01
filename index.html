@@ -128,7 +128,7 @@
             margin-top: 10px;
         }
         
-        /* تنسيق لوحة أزرار السرقة */
+        /* تنسيق لوحة أزرار السرقة (اليسار في RTL) */
         .steal-buttons {
             display: flex;
             justify-content: flex-end; 
@@ -401,62 +401,84 @@
     
     <script>
         // =========================================================
-        // SECTION 6: البيانات
+        // SECTION 6: البيانات (الأسئلة الجديدة)
         // =========================================================
         const questionsData = [
             {
               "id": 1,
-              "question": "شيء يفعله الناس قبل الذهاب للنوم؟",
+              "question": "مكان يكثر فيه الزحام",
               "answers": [
-                {"text": "تنظيف الأسنان", "points": 35, "isRevealed": false},
-                {"text": "تفقد الهاتف/التصفح", "points": 25, "isRevealed": false},
-                {"text": "تغيير الملابس/البيجاما", "points": 15, "isRevealed": false},
-                {"text": "ضبط المنبه", "points": 10, "isRevealed": false},
-                {"text": "شرب الماء", "points": 7, "isRevealed": false},
-                {"text": "قراءة كتاب", "points": 8, "isRevealed": false}
+                {"text": "الأسواق", "points": 34, "isRevealed": false},
+                {"text": "الشوارع الرئيسية", "points": 29, "isRevealed": false},
+                {"text": "المستشفيات", "points": 18, "isRevealed": false},
+                {"text": "المطار", "points": 11, "isRevealed": false},
+                {"text": "الملاعب", "points": 8, "isRevealed": false}
               ]
             },
             {
               "id": 2,
-              "question": "مهنة تعتقد أن العاملين فيها لديهم أكثر إجازات؟",
+              "question": "جهاز كهربائي لا يكاد يخلو منه البيت",
               "answers": [
-                {"text": "المعلم/المدرس", "points": 40, "isRevealed": false},
-                {"text": "الموظف الحكومي", "points": 25, "isRevealed": false},
-                {"text": "الطيار", "points": 15, "isRevealed": false},
-                {"text": "المدير التنفيذي", "points": 10, "isRevealed": false},
-                {"text": "الطبيب", "points": 5, "isRevealed": false},
+                {"text": "الثلاجة", "points": 31, "isRevealed": false},
+                {"text": "التلفاز", "points": 26, "isRevealed": false},
+                {"text": "المكيف", "points": 22, "isRevealed": false},
+                {"text": "الغسالة", "points": 13, "isRevealed": false},
+                {"text": "الميكروويف", "points": 8, "isRevealed": false},
               ]
             },
             {
               "id": 3,
-              "question": "فاكهة نأكلها في فصل الصيف بشكل خاص؟",
+              "question": "شيء يأخذه الشخص معه في السفر",
               "answers": [
-                {"text": "البطيخ", "points": 45, "isRevealed": false},
-                {"text": "المانجو", "points": 20, "isRevealed": false},
-                {"text": "العنب", "points": 15, "isRevealed": false},
-                {"text": "الخوخ/البرقوق", "points": 10, "isRevealed": false},
-                {"text": "التين", "points": 5, "isRevealed": false}
+                {"text": "حقيبة الملابس", "points": 28, "isRevealed": false},
+                {"text": "الجواز / الهوية", "points": 25, "isRevealed": false},
+                {"text": "الجوال", "points": 19, "isRevealed": false},
+                {"text": "المال", "points": 15, "isRevealed": false},
+                {"text": "شاحن الجوال", "points": 9, "isRevealed": false}
               ]
             },
             {
                 "id": 4,
-                "question": "حيوان يخاف منه الكثير من الناس؟",
+                "question": "مكان يذهب إليه الناس للترفيه",
                 "answers": [
-                    {"text": "الثعبان/الأفعى", "points": 30, "isRevealed": false},
-                    {"text": "الصرصور/الحشرات", "points": 25, "isRevealed": false},
-                    {"text": "الفأر", "points": 20, "isRevealed": false},
-                    {"text": "الكلب", "points": 15, "isRevealed": false},
-                    {"text": "العنكبوت", "points": 10, "isRevealed": false}
+                    {"text": "الملاهي", "points": 27, "isRevealed": false},
+                    {"text": "السينما", "points": 21, "isRevealed": false},
+                    {"text": "الكورنيش / الواجهة البحرية", "points": 19, "isRevealed": false},
+                    {"text": "الحدائق", "points": 16, "isRevealed": false},
+                    {"text": "المراكز التجارية", "points": 11, "isRevealed": false}
                 ]
             },
             {
                 "id": 5,
-                "question": "شيء تضعه في محفظتك/جيبك قبل الخروج من المنزل؟",
+                "question": "شيء تفعله لتحافظ على صحتك",
                 "answers": [
-                    {"text": "الهاتف", "points": 40, "isRevealed": false},
-                    {"text": "المفاتيح", "points": 30, "isRevealed": false},
-                    {"text": "النقود/البطاقات", "points": 20, "isRevealed": false},
-                    {"text": "مناديل ورقية", "points": 10, "isRevealed": false}
+                    {"text": "ممارسة الرياضة", "points": 28, "isRevealed": false},
+                    {"text": "الأكل الصحي", "points": 24, "isRevealed": false},
+                    {"text": "شرب الماء", "points": 20, "isRevealed": false},
+                    {"text": "النوم الكافي", "points": 16, "isRevealed": false},
+                    {"text": "الابتعاد عن الوجبات السريعة", "points": 9, "isRevealed": false}
+                ]
+            },
+             {
+                "id": 6,
+                "question": "سبب يجعل الشخص يشعر بالسعادة",
+                "answers": [
+                    {"text": "النجاح", "points": 29, "isRevealed": false},
+                    {"text": "لقاء شخص يحبه", "points": 23, "isRevealed": false},
+                    {"text": "الحصول على هدية", "points": 18, "isRevealed": false},
+                    {"text": "السفر", "points": 16, "isRevealed": false},
+                    {"text": "إنجاز عمل مهم", "points": 11, "isRevealed": false}
+                ]
+            },
+             {
+                "id": 7,
+                "question": "مناسبة اجتماعية يجتمع فيها الناس",
+                "answers": [
+                    {"text": "الزواج", "points": 32, "isRevealed": false},
+                    {"text": "الأعياد", "points": 26, "isRevealed": false},
+                    {"text": "الولائم / العزائم", "points": 18, "isRevealed": false},
+                    {"text": "التخرج", "points": 14, "isRevealed": false},
+                    {"text": "أعياد الميلاد", "points": 9, "isRevealed": false}
                 ]
             }
         ];
@@ -466,7 +488,7 @@
         // =========================================================
         
         // متغيرات حالة اللعبة
-        let questions = questionsData.slice(0, 5); 
+        let questions = questionsData; // تم إبقاء جميع الأسئلة
         let currentQuestionIndex = 0;
         let scoreRed = 0;
         let scoreBlue = 0;
@@ -618,6 +640,7 @@
             selectStartTeamButtons.classList.remove('hidden'); // إظهار أزرار بدء الفريق
             
             // بناء خانات الإجابات مغطاة
+            // نأخذ فقط أول 6 إجابات إذا كان السؤال يحتوي على أكثر
             const answersToDisplay = currentQ.answers.slice(0, 6); 
 
             answersToDisplay.forEach((ans, index) => {
@@ -725,8 +748,8 @@
                 initiateStealOpportunity();
             }
             
-            // **تم حذف الشرط الذي يعطل الزر pre-start-strike-btn هنا،
-            //  مما يسمح له بالعمل إلى ما لا نهاية قبل بدء الجولة.**
+            // **تم حذف الشرط الذي يعطل الزر pre-start-strike-btn هنا، 
+            // مما يسمح له بالعمل إلى ما لا نهاية قبل بدء الجولة.**
         }
         
         function initiateStealOpportunity() {
